@@ -427,6 +427,22 @@ h1, h2, h3 {
 }
 .card-back  { --r: -8deg; }
 .card-mid   { --r: 5deg; }
+.card-mid2 {
+  width: 300px; height: 350px;
+  top: 100px; left: 30px;
+  transform: rotate(3deg);
+  z-index: 2;
+  animation: cardFloat 9s 1.5s ease-in-out infinite;
+  --r: 3deg;
+}
+.card-mid3 {
+  width: 280px; height: 330px;
+  top: 10px; left: 80px;
+  transform: rotate(-5deg);
+  z-index: 2;
+  animation: cardFloat 7s 2s ease-in-out infinite;
+  --r: -5deg;
+}
 .card-front { --r: -2deg; }
 
 /* Live label on front card */
@@ -776,6 +792,18 @@ h1, h2, h3 {
 .about-row:nth-child(4) .about-img img,
 .about-row:nth-child(5) .about-img img {
   height: 520px;
+}
+
+/* Larger images for Secondary Research section */
+#secondary-research .about-img {
+  flex: 1 1 55%;
+}
+#secondary-research .about-text {
+  flex: 1 1 40%;
+}
+#secondary-research .about-img img {
+  height: 580px;
+  width: 100%;
 }
 
 .about-row .about-img img:hover {
